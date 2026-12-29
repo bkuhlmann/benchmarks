@@ -33,14 +33,14 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-       Without Block    14.000 i/100ms
-          With Block    14.000 i/100ms
+       Without Block    13.000 i/100ms
+          With Block    13.000 i/100ms
 Calculating -------------------------------------
-       Without Block    146.507 (± 0.7%) i/s    (6.83 ms/i) -    742.000 in   5.064948s
-          With Block    147.138 (± 0.7%) i/s    (6.80 ms/i) -    742.000 in   5.043408s
+       Without Block    136.456 (± 1.5%) i/s    (7.33 ms/i) -    689.000 in   5.049231s
+          With Block    132.526 (± 1.5%) i/s    (7.55 ms/i) -    663.000 in   5.002794s
 
 Comparison:
-          With Block:      147.1 i/s
-       Without Block:      146.5 i/s - same-ish: difference falls within error
+Without Block:      136.5 i/s
+   With Block:      132.5 i/s - same-ish: difference falls within error

@@ -25,23 +25,23 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-       #sub (string)   773.049k i/100ms
-        #sub (regex)   543.605k i/100ms
-      #gsub (string)   529.823k i/100ms
-       #gsub (regex)   303.931k i/100ms
-                 #tr     1.303M i/100ms
+       #sub (string)   886.209k i/100ms
+        #sub (regex)   454.203k i/100ms
+      #gsub (string)   568.001k i/100ms
+       #gsub (regex)   371.712k i/100ms
+                 #tr     1.392M i/100ms
 Calculating -------------------------------------
-       #sub (string)      8.034M (± 3.1%) i/s  (124.47 ns/i) -     40.199M in   5.008197s
-        #sub (regex)      5.754M (± 2.3%) i/s  (173.81 ns/i) -     28.811M in   5.010357s
-      #gsub (string)      5.589M (± 1.4%) i/s  (178.93 ns/i) -     28.081M in   5.025528s
-       #gsub (regex)      3.195M (± 1.7%) i/s  (313.01 ns/i) -     16.108M in   5.043536s
-                 #tr     14.137M (± 1.7%) i/s   (70.74 ns/i) -     71.667M in   5.071218s
+       #sub (string)      9.566M (± 0.5%) i/s  (104.54 ns/i) -     47.855M in   5.002617s
+        #sub (regex)      6.950M (± 1.4%) i/s  (143.89 ns/i) -     34.974M in   5.032354s
+      #gsub (string)      6.025M (± 2.4%) i/s  (165.98 ns/i) -     30.672M in   5.090967s
+       #gsub (regex)      4.022M (± 1.4%) i/s  (248.62 ns/i) -     20.444M in   5.082791s
+                 #tr     14.251M (± 1.4%) i/s   (70.17 ns/i) -     72.408M in   5.081056s
 
 Comparison:
-                 #tr: 14136555.5 i/s
-       #sub (string):  8033950.8 i/s - 1.76x  slower
-        #sub (regex):  5753543.8 i/s - 2.46x  slower
-      #gsub (string):  5588726.1 i/s - 2.53x  slower
-       #gsub (regex):  3194812.0 i/s - 4.42x  slower
+           #tr: 14250626.6 i/s
+ #sub (string):  9566050.3 i/s - 1.49x  slower
+  #sub (regex):  6949755.7 i/s - 2.05x  slower
+#gsub (string):  6024799.2 i/s - 2.37x  slower
+ #gsub (regex):  4022231.1 i/s - 3.54x  slower

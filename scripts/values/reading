@@ -41,20 +41,20 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-                Data     4.996M i/100ms
-              Struct     4.956M i/100ms
-          OpenStruct     2.695M i/100ms
-          Dry Struct     3.801M i/100ms
+                Data     4.756M i/100ms
+              Struct     4.778M i/100ms
+          OpenStruct     2.647M i/100ms
+          Dry Struct     3.828M i/100ms
 Calculating -------------------------------------
-                Data     65.623M (± 3.1%) i/s   (15.24 ns/i) -    329.765M in   5.031036s
-              Struct     65.816M (± 0.5%) i/s   (15.19 ns/i) -    332.049M in   5.045233s
-          OpenStruct     31.489M (± 0.1%) i/s   (31.76 ns/i) -    159.018M in   5.049951s
-          Dry Struct     46.498M (± 0.2%) i/s   (21.51 ns/i) -    235.678M in   5.068601s
+                Data     74.917M (± 1.5%) i/s   (13.35 ns/i) -    375.692M in   5.014793s
+              Struct     75.081M (± 0.4%) i/s   (13.32 ns/i) -    377.490M in   5.027782s
+          OpenStruct     32.642M (± 0.1%) i/s   (30.64 ns/i) -    164.143M in   5.028628s
+          Dry Struct     50.392M (± 0.4%) i/s   (19.84 ns/i) -    252.678M in   5.014217s
 
 Comparison:
-              Struct: 65816109.5 i/s
-                Data: 65623017.2 i/s - same-ish: difference falls within error
-          Dry Struct: 46497703.7 i/s - 1.42x  slower
-          OpenStruct: 31489086.6 i/s - 2.09x  slower
+    Struct: 75080735.6 i/s
+      Data: 74916736.5 i/s - same-ish: difference falls within error
+Dry Struct: 50392333.6 i/s - 1.49x  slower
+OpenStruct: 32641697.5 i/s - 2.30x  slower

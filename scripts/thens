@@ -26,14 +26,14 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-            standard   518.819k i/100ms
-                then   473.521k i/100ms
+            standard   541.431k i/100ms
+                then   489.475k i/100ms
 Calculating -------------------------------------
-            standard      5.357M (± 1.6%) i/s  (186.69 ns/i) -     26.979M in   5.037822s
-                then      4.990M (± 2.7%) i/s  (200.40 ns/i) -     25.097M in   5.032935s
+            standard      5.587M (± 2.4%) i/s  (178.99 ns/i) -     28.154M in   5.039339s
+                then      5.098M (± 2.5%) i/s  (196.14 ns/i) -     25.942M in   5.088356s
 
 Comparison:
-            standard:  5356571.3 i/s
-                then:  4990075.4 i/s - 1.07x  slower
+standard:  5586925.6 i/s
+    then:  5098341.2 i/s - 1.10x  slower

@@ -23,14 +23,14 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-               #grep   175.145k i/100ms
-             #select   236.877k i/100ms
+               #grep   188.681k i/100ms
+             #select   223.601k i/100ms
 Calculating -------------------------------------
-               #grep      1.794M (± 4.6%) i/s  (557.47 ns/i) -      9.108M in   5.088368s
-             #select      2.448M (± 3.8%) i/s  (408.47 ns/i) -     12.318M in   5.038546s
+               #grep      1.895M (± 2.6%) i/s  (527.84 ns/i) -      9.623M in   5.079246s
+             #select      2.294M (± 0.6%) i/s  (435.96 ns/i) -     11.627M in   5.068969s
 
 Comparison:
-             #select:  2448151.9 i/s
-               #grep:  1793833.0 i/s - 1.36x  slower
+#select:  2293810.0 i/s
+  #grep:  1894519.6 i/s - 1.21x  slower

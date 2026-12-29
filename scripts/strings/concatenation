@@ -81,44 +81,44 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-        Implicit (<)     4.612M i/100ms
-        Implicit (>)     5.156M i/100ms
-   Interpolation (<)     1.681M i/100ms
-   Interpolation (>)   472.381k i/100ms
-              #+ (<)     1.279M i/100ms
-              #+ (>)   161.656k i/100ms
-         #concat (<)   524.718k i/100ms
-         #concat (>)   228.594k i/100ms
-             #<< (<)   576.251k i/100ms
-             #<< (>)   302.123k i/100ms
-      Array#join (<)     1.129M i/100ms
-      Array#join (>)   397.504k i/100ms
+        Implicit (<)     5.191M i/100ms
+        Implicit (>)     4.916M i/100ms
+   Interpolation (<)     1.554M i/100ms
+   Interpolation (>)   451.311k i/100ms
+              #+ (<)     1.417M i/100ms
+              #+ (>)   178.934k i/100ms
+         #concat (<)   554.614k i/100ms
+         #concat (>)   218.372k i/100ms
+             #<< (<)   577.665k i/100ms
+             #<< (>)   299.830k i/100ms
+      Array#join (<)     1.455M i/100ms
+      Array#join (>)   687.315k i/100ms
 Calculating -------------------------------------
-        Implicit (<)     71.067M (± 0.1%) i/s   (14.07 ns/i) -    359.707M in   5.061526s
-        Implicit (>)     71.055M (± 0.2%) i/s   (14.07 ns/i) -    355.735M in   5.006479s
-   Interpolation (<)     18.556M (± 4.3%) i/s   (53.89 ns/i) -     94.139M in   5.083215s
-   Interpolation (>)      5.022M (± 2.0%) i/s  (199.11 ns/i) -     25.509M in   5.080934s
-              #+ (<)     13.447M (± 2.3%) i/s   (74.37 ns/i) -     67.761M in   5.041852s
-              #+ (>)      1.615M (± 1.0%) i/s  (619.16 ns/i) -      8.083M in   5.005058s
-         #concat (<)      5.668M (± 7.9%) i/s  (176.44 ns/i) -     28.335M in   5.027373s
-         #concat (>)      2.535M (± 7.1%) i/s  (394.52 ns/i) -     12.801M in   5.072887s
-             #<< (<)      6.124M (± 5.1%) i/s  (163.30 ns/i) -     31.118M in   5.093028s
-             #<< (>)      3.316M (±11.8%) i/s  (301.60 ns/i) -     16.617M in   5.081439s
-      Array#join (<)     11.789M (± 3.1%) i/s   (84.82 ns/i) -     59.820M in   5.078832s
-      Array#join (>)      4.197M (± 1.6%) i/s  (238.26 ns/i) -     21.068M in   5.020997s
+        Implicit (<)     78.515M (± 0.1%) i/s   (12.74 ns/i) -    394.506M in   5.024600s
+        Implicit (>)     78.297M (± 0.3%) i/s   (12.77 ns/i) -    393.285M in   5.023012s
+   Interpolation (<)     16.831M (± 1.7%) i/s   (59.41 ns/i) -     85.488M in   5.079109s
+   Interpolation (>)      4.900M (± 1.3%) i/s  (204.08 ns/i) -     24.822M in   5.065723s
+              #+ (<)     15.345M (± 1.4%) i/s   (65.17 ns/i) -     77.908M in   5.077059s
+              #+ (>)      1.862M (± 1.0%) i/s  (536.94 ns/i) -      9.484M in   5.092073s
+         #concat (<)      5.754M (± 4.2%) i/s  (173.80 ns/i) -     28.840M in   5.012285s
+         #concat (>)      2.332M (± 8.9%) i/s  (428.81 ns/i) -     11.792M in   5.056587s
+             #<< (<)      6.094M (± 4.9%) i/s  (164.09 ns/i) -     30.616M in   5.023893s
+             #<< (>)      3.073M (± 8.7%) i/s  (325.43 ns/i) -     15.591M in   5.073787s
+      Array#join (<)     15.869M (± 1.7%) i/s   (63.02 ns/i) -     80.027M in   5.043049s
+      Array#join (>)      7.334M (± 0.6%) i/s  (136.34 ns/i) -     37.115M in   5.060424s
 
 Comparison:
-        Implicit (<): 71067132.6 i/s
-        Implicit (>): 71055061.6 i/s - same-ish: difference falls within error
-   Interpolation (<): 18555791.4 i/s - 3.83x  slower
-              #+ (<): 13447051.5 i/s - 5.28x  slower
-      Array#join (<): 11789148.3 i/s - 6.03x  slower
-             #<< (<):  6123868.9 i/s - 11.60x  slower
-         #concat (<):  5667784.5 i/s - 12.54x  slower
-   Interpolation (>):  5022411.6 i/s - 14.15x  slower
-      Array#join (>):  4197045.1 i/s - 16.93x  slower
-             #<< (>):  3315687.6 i/s - 21.43x  slower
-         #concat (>):  2534713.1 i/s - 28.04x  slower
-              #+ (>):  1615100.5 i/s - 44.00x  slower
+     Implicit (<): 78514975.9 i/s
+     Implicit (>): 78296735.1 i/s - same-ish: difference falls within error
+Interpolation (<): 16831349.8 i/s - 4.66x  slower
+   Array#join (<): 15868714.5 i/s - 4.95x  slower
+           #+ (<): 15345179.2 i/s - 5.12x  slower
+   Array#join (>):  7334367.6 i/s - 10.71x  slower
+          #<< (<):  6094127.6 i/s - 12.88x  slower
+      #concat (<):  5753848.4 i/s - 13.65x  slower
+Interpolation (>):  4900012.3 i/s - 16.02x  slower
+          #<< (>):  3072884.2 i/s - 25.55x  slower
+      #concat (>):  2332025.1 i/s - 33.67x  slower
+           #+ (>):  1862405.0 i/s - 42.16x  slower

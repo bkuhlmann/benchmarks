@@ -67,30 +67,26 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-    Block (implicit)     4.377M i/100ms
-Block (implicit guard)
-                         4.307M i/100ms
-    Block (explicit)   765.699k i/100ms
-Block (explicit guard)
-                       733.839k i/100ms
-              Lambda     2.591M i/100ms
-                Proc     2.759M i/100ms
+      Block (implicit)     4.845M i/100ms
+Block (implicit guard)     4.672M i/100ms
+      Block (explicit)   775.998k i/100ms
+Block (explicit guard)   784.298k i/100ms
+                Lambda     3.216M i/100ms
+                  Proc     3.230M i/100ms
 Calculating -------------------------------------
-    Block (implicit)     55.054M (± 0.4%) i/s   (18.16 ns/i) -    275.761M in   5.009019s
-Block (implicit guard)
-                         55.424M (± 0.2%) i/s   (18.04 ns/i) -    279.958M in   5.051249s
-    Block (explicit)      8.617M (±10.7%) i/s  (116.05 ns/i) -     42.879M in   5.028149s
-Block (explicit guard)
-                          8.640M (±11.0%) i/s  (115.74 ns/i) -     43.297M in   5.067570s
-              Lambda     34.272M (± 0.2%) i/s   (29.18 ns/i) -    173.607M in   5.065559s
-                Proc     34.493M (± 0.2%) i/s   (28.99 ns/i) -    173.797M in   5.038588s
+      Block (implicit)     64.963M (± 5.0%) i/s   (15.39 ns/i) -    329.432M in   5.071043s
+Block (implicit guard)     63.648M (± 0.5%) i/s   (15.71 ns/i) -    322.368M in   5.064875s
+      Block (explicit)      8.584M (± 7.4%) i/s  (116.49 ns/i) -     43.456M in   5.062223s
+Block (explicit guard)      8.565M (± 7.1%) i/s  (116.76 ns/i) -     43.136M in   5.036555s
+                Lambda     37.559M (± 0.1%) i/s   (26.62 ns/i) -    189.721M in   5.051273s
+                  Proc     37.505M (± 0.1%) i/s   (26.66 ns/i) -    190.576M in   5.081352s
 
 Comparison:
-Block (implicit guard): 55423617.9 i/s
-    Block (implicit): 55053980.1 i/s - 1.01x  slower
-                Proc: 34493418.9 i/s - 1.61x  slower
-              Lambda: 34272211.4 i/s - 1.62x  slower
-Block (explicit guard):  8640102.7 i/s - 6.41x  slower
-    Block (explicit):  8616900.9 i/s - 6.43x  slower
+      Block (implicit): 64963425.5 i/s
+Block (implicit guard): 63647824.7 i/s - same-ish: difference falls within error
+                Lambda: 37559103.4 i/s - 1.73x  slower
+                  Proc: 37504982.5 i/s - 1.73x  slower
+      Block (explicit):  8584348.8 i/s - 7.57x  slower
+Block (explicit guard):  8564661.8 i/s - 7.59x  slower

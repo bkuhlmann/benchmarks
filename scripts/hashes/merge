@@ -24,20 +24,20 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-               Splat     1.338M i/100ms
-               Merge   951.857k i/100ms
-              Merge!     1.165M i/100ms
-          Dup Merge!   641.603k i/100ms
+               Splat     1.261M i/100ms
+               Merge     1.110M i/100ms
+              Merge!     1.492M i/100ms
+          Dup Merge!   838.995k i/100ms
 Calculating -------------------------------------
-               Splat     14.253M (± 5.1%) i/s   (70.16 ns/i) -     72.227M in   5.080706s
-               Merge      9.126M (± 4.3%) i/s  (109.58 ns/i) -     45.689M in   5.015660s
-              Merge!     12.741M (± 4.1%) i/s   (78.49 ns/i) -     64.086M in   5.038507s
-          Dup Merge!      6.901M (± 4.9%) i/s  (144.90 ns/i) -     34.647M in   5.032388s
+               Splat     19.094M (± 0.8%) i/s   (52.37 ns/i) -     95.830M in   5.018937s
+               Merge     11.459M (±12.9%) i/s   (87.27 ns/i) -     57.735M in   5.038323s
+              Merge!     16.650M (± 0.8%) i/s   (60.06 ns/i) -     83.541M in   5.017434s
+          Dup Merge!      8.997M (± 1.0%) i/s  (111.15 ns/i) -     45.306M in   5.035895s
 
 Comparison:
-               Splat: 14252857.3 i/s
-              Merge!: 12741219.4 i/s - 1.12x  slower
-               Merge:  9125612.2 i/s - 1.56x  slower
-          Dup Merge!:  6901442.6 i/s - 2.07x  slower
+     Splat: 19093683.8 i/s
+    Merge!: 16650059.8 i/s - 1.15x  slower
+     Merge: 11459072.4 i/s - 1.67x  slower
+Dup Merge!:  8996559.7 i/s - 2.12x  slower

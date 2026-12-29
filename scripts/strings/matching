@@ -29,25 +29,23 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-             #match?     2.526M i/100ms
-                 #=~     1.339M i/100ms
-#start_with? (String)
-                         3.002M i/100ms
-#start_with? (Regex)     1.048M i/100ms
-          #end_with?     3.031M i/100ms
+              #match?     1.965M i/100ms
+                  #=~     1.707M i/100ms
+#start_with? (String)     3.236M i/100ms
+ #start_with? (Regex)     1.508M i/100ms
+           #end_with?     3.227M i/100ms
 Calculating -------------------------------------
-             #match?     28.780M (± 0.1%) i/s   (34.75 ns/i) -    143.989M in   5.003006s
-                 #=~     15.506M (± 0.3%) i/s   (64.49 ns/i) -     77.686M in   5.010257s
-#start_with? (String)
-                         34.909M (± 0.1%) i/s   (28.65 ns/i) -    177.099M in   5.073225s
-#start_with? (Regex)     11.312M (± 2.4%) i/s   (88.41 ns/i) -     56.611M in   5.007621s
-          #end_with?     35.429M (± 0.1%) i/s   (28.23 ns/i) -    178.822M in   5.047302s
+              #match?     22.702M (± 0.3%) i/s   (44.05 ns/i) -    113.968M in   5.020288s
+                  #=~     19.247M (± 0.6%) i/s   (51.96 ns/i) -     97.310M in   5.055780s
+#start_with? (String)     37.891M (± 1.6%) i/s   (26.39 ns/i) -    190.941M in   5.039167s
+ #start_with? (Regex)     17.350M (± 0.7%) i/s   (57.64 ns/i) -     87.469M in   5.041532s
+           #end_with?     38.384M (± 0.2%) i/s   (26.05 ns/i) -    193.599M in   5.043774s
 
 Comparison:
-          #end_with?: 35429317.7 i/s
-#start_with? (String): 34908613.0 i/s - 1.01x  slower
-             #match?: 28780485.2 i/s - 1.23x  slower
-                 #=~: 15505538.4 i/s - 2.28x  slower
-#start_with? (Regex): 11311568.1 i/s - 3.13x  slower
+           #end_with?: 38383734.1 i/s
+#start_with? (String): 37891462.0 i/s - same-ish: difference falls within error
+              #match?: 22701572.9 i/s - 1.69x  slower
+                  #=~: 19247288.8 i/s - 1.99x  slower
+ #start_with? (Regex): 17349684.2 i/s - 2.21x  slower

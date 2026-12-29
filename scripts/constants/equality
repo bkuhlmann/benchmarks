@@ -22,14 +22,14 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-      Constant First     4.277M i/100ms
-         Value First     4.309M i/100ms
+      Constant First     4.624M i/100ms
+         Value First     4.616M i/100ms
 Calculating -------------------------------------
-      Constant First     55.538M (± 0.2%) i/s   (18.01 ns/i) -    278.012M in   5.005822s
-         Value First     55.303M (± 1.9%) i/s   (18.08 ns/i) -    280.063M in   5.066325s
+      Constant First     60.823M (± 0.1%) i/s   (16.44 ns/i) -    305.176M in   5.017447s
+         Value First     60.732M (± 0.5%) i/s   (16.47 ns/i) -    304.648M in   5.016236s
 
 Comparison:
-      Constant First: 55537887.6 i/s
-         Value First: 55302727.6 i/s - same-ish: difference falls within error
+Constant First: 60823059.2 i/s
+   Value First: 60732458.4 i/s - same-ish: difference falls within error

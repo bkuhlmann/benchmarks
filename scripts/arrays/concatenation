@@ -49,29 +49,29 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-                  #+     2.041M i/100ms
-                 #+=   920.566k i/100ms
-             #concat   763.628k i/100ms
-                  #|   510.613k i/100ms
-      #<< + #flatten   221.842k i/100ms
-    splat + #flatten   241.441k i/100ms
-         multi-splat     1.086M i/100ms
+                  #+     2.143M i/100ms
+                 #+=     1.001M i/100ms
+             #concat   749.293k i/100ms
+                  #|   632.966k i/100ms
+      #<< + #flatten   218.132k i/100ms
+    splat + #flatten   227.203k i/100ms
+         multi-splat   999.243k i/100ms
 Calculating -------------------------------------
-                  #+     22.794M (± 1.8%) i/s   (43.87 ns/i) -    114.323M in   5.017221s
-                 #+=      9.402M (± 3.9%) i/s  (106.36 ns/i) -     47.869M in   5.099447s
-             #concat      8.085M (± 2.7%) i/s  (123.69 ns/i) -     40.472M in   5.009540s
-                  #|      5.224M (± 2.0%) i/s  (191.43 ns/i) -     26.552M in   5.085088s
-      #<< + #flatten      2.372M (± 4.8%) i/s  (421.59 ns/i) -     11.979M in   5.062112s
-    splat + #flatten      2.447M (± 5.0%) i/s  (408.69 ns/i) -     12.313M in   5.044622s
-         multi-splat     11.437M (± 3.0%) i/s   (87.43 ns/i) -     57.535M in   5.034896s
+                  #+     24.786M (± 0.9%) i/s   (40.35 ns/i) -    124.275M in   5.013967s
+                 #+=     11.080M (± 0.9%) i/s   (90.25 ns/i) -     56.041M in   5.057659s
+             #concat      7.928M (± 4.4%) i/s  (126.14 ns/i) -     39.713M in   5.009256s
+                  #|      6.393M (± 2.1%) i/s  (156.42 ns/i) -     32.281M in   5.049530s
+      #<< + #flatten      2.182M (± 9.0%) i/s  (458.19 ns/i) -     11.125M in   5.097255s
+    splat + #flatten      2.228M (± 6.8%) i/s  (448.90 ns/i) -     11.360M in   5.099517s
+         multi-splat     10.385M (± 4.3%) i/s   (96.30 ns/i) -     51.961M in   5.003610s
 
 Comparison:
-                  #+: 22793834.0 i/s
-         multi-splat: 11437362.6 i/s - 1.99x  slower
-                 #+=:  9401673.8 i/s - 2.42x  slower
-             #concat:  8085032.5 i/s - 2.82x  slower
-                  #|:  5223801.3 i/s - 4.36x  slower
-    splat + #flatten:  2446861.9 i/s - 9.32x  slower
-      #<< + #flatten:  2371963.7 i/s - 9.61x  slower
+              #+: 24785700.8 i/s
+             #+=: 11080487.6 i/s - 2.24x  slower
+     multi-splat: 10384629.5 i/s - 2.39x  slower
+         #concat:  7927829.8 i/s - 3.13x  slower
+              #|:  6392924.9 i/s - 3.88x  slower
+splat + #flatten:  2227691.4 i/s - 11.13x  slower
+  #<< + #flatten:  2182494.7 i/s - 11.36x  slower

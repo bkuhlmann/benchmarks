@@ -65,26 +65,26 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-          Direct (s)     1.639M i/100ms
-          Direct (m)   593.203k i/100ms
-            Proc (s)   796.563k i/100ms
-            Proc (m)   286.583k i/100ms
-  Method To Proc (s)   341.162k i/100ms
-  Method To Proc (m)   219.307k i/100ms
+          Direct (s)     1.600M i/100ms
+          Direct (m)   590.452k i/100ms
+            Proc (s)   810.784k i/100ms
+            Proc (m)   299.761k i/100ms
+  Method To Proc (s)   327.499k i/100ms
+  Method To Proc (m)   218.247k i/100ms
 Calculating -------------------------------------
-          Direct (s)     17.826M (± 4.3%) i/s   (56.10 ns/i) -     90.123M in   5.065128s
-          Direct (m)      6.082M (± 2.4%) i/s  (164.41 ns/i) -     30.847M in   5.074261s
-            Proc (s)      9.032M (± 2.0%) i/s  (110.72 ns/i) -     45.404M in   5.028831s
-            Proc (m)      2.991M (± 2.5%) i/s  (334.33 ns/i) -     15.189M in   5.081408s
-  Method To Proc (s)      3.705M (± 7.5%) i/s  (269.92 ns/i) -     18.423M in   5.000012s
-  Method To Proc (m)      2.244M (± 5.9%) i/s  (445.60 ns/i) -     11.185M in   5.000913s
+          Direct (s)     18.175M (± 1.6%) i/s   (55.02 ns/i) -     91.220M in   5.019056s
+          Direct (m)      6.328M (± 1.8%) i/s  (158.04 ns/i) -     31.884M in   5.038863s
+            Proc (s)      9.499M (± 2.9%) i/s  (105.28 ns/i) -     47.836M in   5.036059s
+            Proc (m)      3.254M (± 1.3%) i/s  (307.35 ns/i) -     16.487M in   5.067232s
+  Method To Proc (s)      3.620M (± 6.8%) i/s  (276.26 ns/i) -     18.340M in   5.066529s
+  Method To Proc (m)      2.319M (± 4.4%) i/s  (431.21 ns/i) -     11.785M in   5.081943s
 
 Comparison:
-          Direct (s): 17826000.7 i/s
-            Proc (s):  9032188.7 i/s - 1.97x  slower
-          Direct (m):  6082449.7 i/s - 2.93x  slower
-  Method To Proc (s):  3704747.0 i/s - 4.81x  slower
-            Proc (m):  2991088.4 i/s - 5.96x  slower
-  Method To Proc (m):  2244146.0 i/s - 7.94x  slower
+        Direct (s): 18174767.9 i/s
+          Proc (s):  9498748.1 i/s - 1.91x  slower
+        Direct (m):  6327698.9 i/s - 2.87x  slower
+Method To Proc (s):  3619824.1 i/s - 5.02x  slower
+          Proc (m):  3253621.5 i/s - 5.59x  slower
+Method To Proc (m):  2319061.4 i/s - 7.84x  slower

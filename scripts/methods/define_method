@@ -60,17 +60,17 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-             Wrapped     1.513M i/100ms
-             Defined     1.452M i/100ms
-           Delegated     1.057M i/100ms
+             Wrapped     1.437M i/100ms
+             Defined     1.471M i/100ms
+           Delegated     1.005M i/100ms
 Calculating -------------------------------------
-             Wrapped     16.392M (± 2.2%) i/s   (61.00 ns/i) -     83.190M in   5.077430s
-             Defined     16.887M (± 3.4%) i/s   (59.22 ns/i) -     85.679M in   5.079576s
-           Delegated     11.425M (± 2.3%) i/s   (87.53 ns/i) -     58.122M in   5.090109s
+             Wrapped     15.885M (± 0.8%) i/s   (62.95 ns/i) -     80.498M in   5.067639s
+             Defined     16.006M (± 0.9%) i/s   (62.48 ns/i) -     80.895M in   5.054183s
+           Delegated     11.200M (± 0.9%) i/s   (89.29 ns/i) -     56.280M in   5.025151s
 
 Comparison:
-             Defined: 16887107.4 i/s
-             Wrapped: 16392341.2 i/s - same-ish: difference falls within error
-           Delegated: 11425005.5 i/s - 1.48x  slower
+  Defined: 16005552.2 i/s
+  Wrapped: 15884755.8 i/s - same-ish: difference falls within error
+Delegated: 11199674.6 i/s - 1.43x  slower

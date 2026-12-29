@@ -28,20 +28,20 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-                 #[]     2.541M i/100ms
- Module.get (symbol)     3.355M i/100ms
- Module.get (string)     1.649M i/100ms
-          Object.get   999.683k i/100ms
+                 #[]     2.634M i/100ms
+ Module.get (symbol)     3.250M i/100ms
+ Module.get (string)     1.528M i/100ms
+          Object.get   946.744k i/100ms
 Calculating -------------------------------------
-                 #[]     30.883M (± 0.4%) i/s   (32.38 ns/i) -    155.018M in   5.019618s
- Module.get (symbol)     40.391M (± 0.3%) i/s   (24.76 ns/i) -    204.660M in   5.067003s
- Module.get (string)     18.154M (± 0.6%) i/s   (55.08 ns/i) -     92.351M in   5.087198s
-          Object.get     10.796M (± 0.5%) i/s   (92.63 ns/i) -     53.983M in   5.000510s
+                 #[]     30.863M (± 0.3%) i/s   (32.40 ns/i) -    155.423M in   5.035922s
+ Module.get (symbol)     39.705M (± 0.1%) i/s   (25.19 ns/i) -    201.502M in   5.075017s
+ Module.get (string)     16.906M (± 0.2%) i/s   (59.15 ns/i) -     85.550M in   5.060260s
+          Object.get     10.015M (± 1.2%) i/s   (99.85 ns/i) -     50.177M in   5.010248s
 
 Comparison:
- Module.get (symbol): 40391128.3 i/s
-                 #[]: 30882959.9 i/s - 1.31x  slower
- Module.get (string): 18154323.3 i/s - 2.22x  slower
-          Object.get: 10795788.7 i/s - 3.74x  slower
+Module.get (symbol): 39704752.5 i/s
+                #[]: 30862890.6 i/s - 1.29x  slower
+Module.get (string): 16906184.3 i/s - 2.35x  slower
+         Object.get: 10014959.7 i/s - 3.96x  slower

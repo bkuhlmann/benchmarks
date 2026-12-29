@@ -38,14 +38,14 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-              Reduce    60.829k i/100ms
-         With Object   112.893k i/100ms
+              Reduce    61.528k i/100ms
+         With Object   106.025k i/100ms
 Calculating -------------------------------------
-              Reduce    613.452k (± 1.4%) i/s    (1.63 μs/i) -      3.102M in   5.058093s
-         With Object      1.172M (± 4.9%) i/s  (853.10 ns/i) -      5.870M in   5.020591s
+              Reduce    647.399k (± 1.2%) i/s    (1.54 μs/i) -      3.261M in   5.037055s
+         With Object      1.096M (± 1.7%) i/s  (912.05 ns/i) -      5.513M in   5.028416s
 
 Comparison:
-         With Object:  1172192.0 i/s
-              Reduce:   613451.9 i/s - 1.91x  slower
+With Object:  1096428.8 i/s
+     Reduce:   647398.9 i/s - 1.69x  slower

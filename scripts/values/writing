@@ -29,17 +29,17 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-                Data   362.337k i/100ms
-              Struct     4.119M i/100ms
-          OpenStruct     2.193M i/100ms
+                Data   506.895k i/100ms
+              Struct     4.982M i/100ms
+          OpenStruct     2.295M i/100ms
 Calculating -------------------------------------
-                Data      3.656M (± 4.5%) i/s  (273.55 ns/i) -     18.479M in   5.065731s
-              Struct     51.295M (± 0.2%) i/s   (19.50 ns/i) -    259.477M in   5.058586s
-          OpenStruct     25.689M (± 1.2%) i/s   (38.93 ns/i) -    129.410M in   5.038280s
+                Data      5.463M (± 0.6%) i/s  (183.05 ns/i) -     27.372M in   5.010486s
+              Struct     67.354M (± 0.1%) i/s   (14.85 ns/i) -    338.762M in   5.029573s
+          OpenStruct     27.832M (± 1.4%) i/s   (35.93 ns/i) -    140.018M in   5.030780s
 
 Comparison:
-              Struct: 51294551.5 i/s
-          OpenStruct: 25689237.2 i/s - 2.00x  slower
-                Data:  3655574.7 i/s - 14.03x  slower
+    Struct: 67353931.6 i/s
+OpenStruct: 27832227.6 i/s - 2.42x  slower
+      Data:  5463009.0 i/s - 12.33x  slower

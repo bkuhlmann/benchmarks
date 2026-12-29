@@ -25,20 +25,20 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-             Integer     5.201M i/100ms
-               Float     4.672M i/100ms
-            Rational     1.511M i/100ms
-          BigDecimal   392.886k i/100ms
+             Integer     4.502M i/100ms
+               Float     4.369M i/100ms
+            Rational     1.650M i/100ms
+          BigDecimal   717.200k i/100ms
 Calculating -------------------------------------
-             Integer     69.051M (± 2.1%) i/s   (14.48 ns/i) -    348.490M in   5.049610s
-               Float     60.799M (± 0.2%) i/s   (16.45 ns/i) -    308.361M in   5.071791s
-            Rational     16.517M (± 2.9%) i/s   (60.54 ns/i) -     83.094M in   5.035595s
-          BigDecimal      4.020M (± 7.6%) i/s  (248.76 ns/i) -     20.037M in   5.011139s
+             Integer     78.139M (± 0.3%) i/s   (12.80 ns/i) -    391.704M in   5.012940s
+               Float     67.314M (± 0.3%) i/s   (14.86 ns/i) -    340.756M in   5.062198s
+            Rational     18.533M (± 0.8%) i/s   (53.96 ns/i) -     94.067M in   5.075628s
+          BigDecimal      7.709M (± 0.9%) i/s  (129.72 ns/i) -     38.729M in   5.023736s
 
 Comparison:
-             Integer: 69051130.2 i/s
-               Float: 60799372.8 i/s - 1.14x  slower
-            Rational: 16517265.0 i/s - 4.18x  slower
-          BigDecimal:  4019908.7 i/s - 17.18x  slower
+   Integer: 78138545.6 i/s
+     Float: 67313863.3 i/s - 1.16x  slower
+  Rational: 18533017.2 i/s - 4.22x  slower
+BigDecimal:  7709163.1 i/s - 10.14x  slower

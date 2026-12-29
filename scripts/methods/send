@@ -39,17 +39,17 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-              Static     2.450M i/100ms
-   Dynamic (strings)   950.975k i/100ms
-   Dynamic (symbols)     1.212M i/100ms
+              Static     2.657M i/100ms
+   Dynamic (strings)     1.089M i/100ms
+   Dynamic (symbols)     1.519M i/100ms
 Calculating -------------------------------------
-              Static     27.059M (± 3.1%) i/s   (36.96 ns/i) -    137.182M in   5.074840s
-   Dynamic (strings)     11.243M (± 0.8%) i/s   (88.94 ns/i) -     57.058M in   5.075304s
-   Dynamic (symbols)     15.294M (± 1.3%) i/s   (65.39 ns/i) -     77.579M in   5.073369s
+              Static     31.271M (± 0.1%) i/s   (31.98 ns/i) -    156.758M in   5.012835s
+   Dynamic (strings)     12.563M (± 0.4%) i/s   (79.60 ns/i) -     63.166M in   5.027807s
+   Dynamic (symbols)     17.844M (± 1.8%) i/s   (56.04 ns/i) -     89.633M in   5.023196s
 
 Comparison:
-              Static: 27058712.0 i/s
-   Dynamic (symbols): 15293984.0 i/s - 1.77x  slower
-   Dynamic (strings): 11243136.2 i/s - 2.41x  slower
+           Static: 31271358.8 i/s
+Dynamic (symbols): 17843732.2 i/s - 1.75x  slower
+Dynamic (strings): 12563342.2 i/s - 2.49x  slower

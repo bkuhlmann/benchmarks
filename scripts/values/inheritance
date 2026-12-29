@@ -28,14 +28,14 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-              Struct   558.663k i/100ms
-            Subclass   529.001k i/100ms
+              Struct   761.421k i/100ms
+            Subclass   758.628k i/100ms
 Calculating -------------------------------------
-              Struct      5.979M (± 2.0%) i/s  (167.25 ns/i) -     30.168M in   5.047641s
-            Subclass      5.465M (± 2.1%) i/s  (182.99 ns/i) -     27.508M in   5.035777s
+              Struct      8.630M (± 1.6%) i/s  (115.88 ns/i) -     43.401M in   5.029243s
+            Subclass      7.989M (±13.4%) i/s  (125.17 ns/i) -     40.207M in   5.032746s
 
 Comparison:
-              Struct:  5979019.4 i/s
-            Subclass:  5464846.9 i/s - 1.09x  slower
+  Struct:  8629727.6 i/s
+Subclass:  7989134.4 i/s - same-ish: difference falls within error

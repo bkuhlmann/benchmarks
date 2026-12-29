@@ -58,34 +58,34 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-   Data (positional)   347.645k i/100ms
-      Data (keyword)   362.798k i/100ms
-       Data (custom)   305.941k i/100ms
- Struct (positional)     1.134M i/100ms
-    Struct (keyword)   352.578k i/100ms
-     Struct (custom)   403.416k i/100ms
-          OpenStruct     8.106k i/100ms
-          Dry Struct   127.913k i/100ms
+   Data (positional)     1.949M i/100ms
+      Data (keyword)   518.082k i/100ms
+       Data (custom)   408.650k i/100ms
+ Struct (positional)     1.739M i/100ms
+    Struct (keyword)   538.533k i/100ms
+     Struct (custom)   536.398k i/100ms
+          OpenStruct     9.466k i/100ms
+          Dry Struct   119.613k i/100ms
 Calculating -------------------------------------
-   Data (positional)      3.695M (± 2.2%) i/s  (270.64 ns/i) -     18.773M in   5.083364s
-      Data (keyword)      3.790M (± 2.7%) i/s  (263.83 ns/i) -     19.228M in   5.076899s
-       Data (custom)      3.181M (± 4.4%) i/s  (314.39 ns/i) -     15.909M in   5.011290s
- Struct (positional)     12.671M (± 3.2%) i/s   (78.92 ns/i) -     63.494M in   5.016454s
-    Struct (keyword)      3.691M (± 2.6%) i/s  (270.94 ns/i) -     18.687M in   5.066576s
-     Struct (custom)      4.115M (± 3.9%) i/s  (243.03 ns/i) -     20.574M in   5.008155s
-          OpenStruct     98.977k (±23.9%) i/s   (10.10 μs/i) -    478.254k in   5.053046s
-          Dry Struct      1.305M (± 4.8%) i/s  (766.10 ns/i) -      6.524M in   5.009218s
+   Data (positional)     23.189M (± 3.7%) i/s   (43.12 ns/i) -    116.970M in   5.044204s
+      Data (keyword)      5.506M (± 1.3%) i/s  (181.63 ns/i) -     27.976M in   5.081332s
+       Data (custom)      4.389M (± 1.1%) i/s  (227.86 ns/i) -     22.067M in   5.028181s
+ Struct (positional)     19.745M (± 1.1%) i/s   (50.65 ns/i) -     99.116M in   5.019786s
+    Struct (keyword)      5.824M (± 1.0%) i/s  (171.69 ns/i) -     29.619M in   5.085448s
+     Struct (custom)      5.924M (± 0.8%) i/s  (168.82 ns/i) -     30.038M in   5.070984s
+          OpenStruct    108.986k (± 5.6%) i/s    (9.18 μs/i) -    549.028k in   5.037597s
+          Dry Struct      1.271M (± 2.4%) i/s  (786.81 ns/i) -      6.459M in   5.082065s
 
 Comparison:
- Struct (positional): 12670762.4 i/s
-     Struct (custom):  4114733.4 i/s - 3.08x  slower
-      Data (keyword):  3790379.2 i/s - 3.34x  slower
-   Data (positional):  3694910.1 i/s - 3.43x  slower
-    Struct (keyword):  3690814.1 i/s - 3.43x  slower
-       Data (custom):  3180762.4 i/s - 3.98x  slower
-          Dry Struct:  1305310.7 i/s - 9.71x  slower
-          OpenStruct:    98977.4 i/s - 128.02x  slower
+  Data (positional): 23188955.1 i/s
+Struct (positional): 19744983.2 i/s - 1.17x  slower
+    Struct (custom):  5923562.0 i/s - 3.91x  slower
+   Struct (keyword):  5824327.6 i/s - 3.98x  slower
+     Data (keyword):  5505727.2 i/s - 4.21x  slower
+      Data (custom):  4388684.5 i/s - 5.28x  slower
+         Dry Struct:  1270960.1 i/s - 18.25x  slower
+         OpenStruct:   108986.1 i/s - 212.77x  slower
 
 ℹ️ `Data` is fastest when members are small (like three or less) but performance degrades when more members are added (like five or more). This is because `Data` always initializes with a `Hash` which is not the case with a `Struct`. Additionally, passing keyword arguments to/from Ruby to Ruby is optimized while to/from Ruby/C is not.

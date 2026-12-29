@@ -26,14 +26,14 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-              Public     1.972M i/100ms
-             Private     4.431M i/100ms
+              Public     1.888M i/100ms
+             Private     4.132M i/100ms
 Calculating -------------------------------------
-              Public     22.708M (± 1.7%) i/s   (44.04 ns/i) -    114.397M in   5.039230s
-             Private     56.018M (±14.3%) i/s   (17.85 ns/i) -    265.872M in   5.054211s
+              Public     23.812M (± 0.2%) i/s   (42.00 ns/i) -    120.841M in   5.074801s
+             Private     66.065M (± 0.2%) i/s   (15.14 ns/i) -    330.572M in   5.003750s
 
 Comparison:
-             Private: 56018442.7 i/s
-              Public: 22707682.3 i/s - 2.47x  slower
+Private: 66064947.3 i/s
+ Public: 23811998.1 i/s - 2.77x  slower

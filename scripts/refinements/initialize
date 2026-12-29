@@ -40,14 +40,14 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-                With     2.610M i/100ms
-             Without     2.478M i/100ms
+                With     3.200M i/100ms
+             Without     3.024M i/100ms
 Calculating -------------------------------------
-                With     30.900M (± 2.1%) i/s   (32.36 ns/i) -    156.573M in   5.069302s
-             Without     30.128M (± 2.8%) i/s   (33.19 ns/i) -    151.164M in   5.021253s
+                With     39.907M (± 1.1%) i/s   (25.06 ns/i) -    201.578M in   5.051263s
+             Without     39.822M (± 1.2%) i/s   (25.11 ns/i) -    199.588M in   5.011954s
 
 Comparison:
-                With: 30899772.3 i/s
-             Without: 30127903.2 i/s - same-ish: difference falls within error
+   With: 39906545.0 i/s
+Without: 39822463.7 i/s - same-ish: difference falls within error

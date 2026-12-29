@@ -67,20 +67,20 @@ end
 
 __END__
 
-ruby 4.0.0 (2025-12-25 revision 553f1675f3) +YJIT +PRISM [arm64-darwin25.2.0]
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +YJIT +PRISM [arm64-darwin25.6.0]
 Warming up --------------------------------------
-             Forward     2.154M i/100ms
-            Delegate     1.730M i/100ms
-    Simple Delegator   455.864k i/100ms
-      Delegate Class   454.933k i/100ms
+             Forward     2.167M i/100ms
+            Delegate     1.744M i/100ms
+    Simple Delegator   521.466k i/100ms
+      Delegate Class   539.718k i/100ms
 Calculating -------------------------------------
-             Forward     25.482M (± 0.2%) i/s   (39.24 ns/i) -    129.237M in   5.071790s
-            Delegate     21.359M (± 1.0%) i/s   (46.82 ns/i) -    107.246M in   5.021639s
-    Simple Delegator      5.139M (± 3.5%) i/s  (194.60 ns/i) -     25.984M in   5.062787s
-      Delegate Class      5.153M (± 4.2%) i/s  (194.04 ns/i) -     25.931M in   5.041101s
+             Forward     26.658M (± 0.9%) i/s   (37.51 ns/i) -    134.331M in   5.039037s
+            Delegate     22.608M (± 0.2%) i/s   (44.23 ns/i) -    113.383M in   5.015226s
+    Simple Delegator      6.177M (± 0.6%) i/s  (161.89 ns/i) -     31.288M in   5.065084s
+      Delegate Class      6.122M (± 0.8%) i/s  (163.35 ns/i) -     30.764M in   5.025267s
 
 Comparison:
-             Forward: 25481756.8 i/s
-            Delegate: 21359007.4 i/s - 1.19x  slower
-      Delegate Class:  5153461.2 i/s - 4.94x  slower
-    Simple Delegator:  5138633.7 i/s - 4.96x  slower
+         Forward: 26658007.9 i/s
+        Delegate: 22607821.7 i/s - 1.18x  slower
+Simple Delegator:  6177184.8 i/s - 4.32x  slower
+  Delegate Class:  6121849.0 i/s - 4.35x  slower
